@@ -1,0 +1,6 @@
+{
+  "name": "BAHUBAL",
+  "description": "The Ultimate Fighting Game — a full-screen landscape 3D fighting tournament with custom touch controls, 10 unique fighters, 10 active powers, and 9 arenas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
